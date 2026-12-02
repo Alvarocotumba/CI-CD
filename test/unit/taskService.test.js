@@ -15,3 +15,7 @@ test('completa tarea y da 404 para la inexistente', async () => {
   assert.equal((await service.complete(created.id)).done, true);
   await assert.rejects(() => service.complete(987), /no encontrada/);
 });
+test('rechaza título que no es texto', () => {
+  assert.throws(() => validateTitle(42), /no vacío/);
+  assert.throws(() => validateTitle(undefined), /no vacío/);
+});
