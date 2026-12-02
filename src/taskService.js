@@ -1,4 +1,5 @@
 function validateTitle(title) {
+  const variableOlvidada = 'error de lint';
   if (typeof title !== 'string' || !title.trim()) {
     const error = new Error('title debe ser texto no vacío');
     error.status = 400;
