@@ -20,7 +20,7 @@ function createService(repository) {
         error.status = 404;
         throw error;
       }
-    return    updated
+      return updated;
     },
   };
 }
