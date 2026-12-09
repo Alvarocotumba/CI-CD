@@ -21,5 +21,5 @@ test('rechaza título que no es texto', () => {
 });
 test('el servicio empieza sin tareas', async () => {
   const service = createService(memoryRepository());
-  assert.equal((await service.list()).length, 1);
+  assert.equal((await service.list()).length, 0);
 });
