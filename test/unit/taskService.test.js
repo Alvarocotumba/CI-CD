@@ -19,3 +19,7 @@ test('rechaza título que no es texto', () => {
   assert.throws(() => validateTitle(42), /no vacío/);
   assert.throws(() => validateTitle(undefined), /no vacío/);
 });
+test('el servicio empieza sin tareas', async () => {
+  const service = createService(memoryRepository());
+  assert.equal((await service.list()).length, 0);
+});
